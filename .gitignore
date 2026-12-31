@@ -1,3 +1,4 @@
 Gallery*
 *.zip
-1*.*
+# 1*.*
+!oriental/images/1.webp
